@@ -26,3 +26,5 @@ After adding or changing environment variables, redeploy the project.
 - Profile answers are cached for 10 minutes and stories for 2 minutes, so Instagram is not hit again and again.
 - If Instagram rate limits the server, the API returns `rate_limited`. Wait and try later, do not retry in a loop.
 - Private account stories only work when the dummy account follows that account.
+
+- Source lives on GitHub (ASDxTECH). Pushing to the main branch auto-deploys on Vercel.
